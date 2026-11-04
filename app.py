@@ -494,13 +494,7 @@ if uploaded_file:
         st.markdown("""
         **Team KB — SENTINEL Urban Conflict Detector**
 
-        | Member | Contact |
-        |---|---|
-        | Ayush Bankar | +91 8237184068 |
-        | Suraj Madane | +91 9284395390 |
-        | Jay Godse | +91 9403316619 |
-        | Abhijeet Chavan | +91 8956570991 |
-        | Swarangi Kothawade | +91 9604288562 |
+        **Members:** Ayush Bankar · Suraj Madane · Jay Godse · Abhijeet Chavan · Swarangi Kothawade
 
         📧 **Email:** teamkb@gmail.com
         🔗 **LinkedIn:** https://www.linkedin.com/in/TEAMKB-a3a934289/

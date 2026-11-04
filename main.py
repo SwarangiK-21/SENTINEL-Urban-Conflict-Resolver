@@ -347,7 +347,7 @@ class UrbanConflictDetector:
 # ---------------------------------------------------
 if __name__ == "__main__":
 
-    df = pd.read_csv("urban_requests.csv")
+    df = pd.read_csv("data/urban_requests_sample_2.csv")
 
     detector = UrbanConflictDetector(df)
 
